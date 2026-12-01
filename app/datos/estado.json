@@ -20,8 +20,8 @@
  ],
  "fallos_descarga": {},
  "avisos": [],
- "sp500": 7337.59,
- "eurusd": 1.0874293,
+ "sp500": 7344.73,
+ "eurusd": 1.09218,
  "historia_sec": true,
  "revisadas_7m": [
   "AAPL",
@@ -34,8 +34,10 @@
  ],
  "resumen": {
   "valoradas": 499,
-  "por_debajo_central": 232,
-  "potencial_mediano": -0.0569
+  "por_debajo_central": 238,
+  "potencial_mediano": -0.0458
  },
- "alertas_activas": []
+ "alertas_activas": [],
+ "actualizado_diario": "2026-12-01T10:12+00:00",
+ "cotizaciones_diarias": 503
 }
