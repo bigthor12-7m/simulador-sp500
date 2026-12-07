@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-11-30T17:31+00:00",
- "fecha_mercado": "2026-12-04",
+ "actualizado": "2026-12-07T17:37+00:00",
+ "fecha_mercado": "2026-12-07",
  "fuente_lista": "Wikipedia (List of S&P 500 companies)",
  "componentes": 503,
- "valoradas": 499,
+ "valoradas": 498,
  "no_valoradas": {
   "Otra clase de acciones de la misma empresa: ver GOOGL": 1,
-  "Datos financieros insuficientes en Yahoo Finance (beneficio operativo)": 1,
+  "Datos financieros insuficientes en Yahoo Finance (beneficio operativo)": 2,
   "Otra clase de acciones de la misma empresa: ver FOXA": 1,
   "Otra clase de acciones de la misma empresa: ver NWSA": 1
  },
@@ -20,8 +20,8 @@
  ],
  "fallos_descarga": {},
  "avisos": [],
- "sp500": 7297.07,
- "eurusd": 1.0829543,
+ "sp500": 7207.74,
+ "eurusd": 1.0870746,
  "historia_sec": true,
  "revisadas_7m": [
   "AAPL",
@@ -33,11 +33,9 @@
   "TSLA"
  ],
  "resumen": {
-  "valoradas": 499,
-  "por_debajo_central": 227,
-  "potencial_mediano": -0.0546
+  "valoradas": 498,
+  "por_debajo_central": 232,
+  "potencial_mediano": -0.0431
  },
- "alertas_activas": [],
- "actualizado_diario": "2026-12-05T03:06+00:00",
- "cotizaciones_diarias": 503
+ "alertas_activas": []
 }
