@@ -1,6 +1,6 @@
 {
  "actualizado": "2026-12-07T17:37+00:00",
- "fecha_mercado": "2026-12-15",
+ "fecha_mercado": "2026-12-16",
  "fuente_lista": "Wikipedia (List of S&P 500 companies)",
  "componentes": 503,
  "valoradas": 498,
@@ -20,8 +20,8 @@
  ],
  "fallos_descarga": {},
  "avisos": [],
- "sp500": 6893.46,
- "eurusd": 1.072271,
+ "sp500": 6974.08,
+ "eurusd": 1.0679197,
  "historia_sec": true,
  "revisadas_7m": [
   "AAPL",
@@ -34,10 +34,10 @@
  ],
  "resumen": {
   "valoradas": 498,
-  "por_debajo_central": 267,
-  "potencial_mediano": 0.0358
+  "por_debajo_central": 258,
+  "potencial_mediano": 0.0297
  },
  "alertas_activas": [],
- "actualizado_diario": "2026-12-16T09:38+00:00",
+ "actualizado_diario": "2026-12-17T01:55+00:00",
  "cotizaciones_diarias": 503
 }
