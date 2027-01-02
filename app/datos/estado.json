@@ -21,7 +21,7 @@
  "fallos_descarga": {},
  "avisos": [],
  "sp500": 7265.61,
- "eurusd": 1.0539628,
+ "eurusd": 1.0544074,
  "historia_sec": true,
  "revisadas_7m": [
   "AAPL",
@@ -38,6 +38,6 @@
   "potencial_mediano": -0.0231
  },
  "alertas_activas": [],
- "actualizado_diario": "2027-01-01T02:10+00:00",
+ "actualizado_diario": "2027-01-02T02:13+00:00",
  "cotizaciones_diarias": 503
 }
